@@ -1,0 +1,149 @@
+.project-details-container {
+  display: flex;
+}
+
+.main-content {
+  margin-left: 220px; /* match Navbar width */
+  padding: 40px 32px;
+  flex: 1;
+  min-height: 100vh;
+  background: #f4f6fa;
+  box-sizing: border-box;
+}
+
+/* Form styling */
+.task-form {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 32px;
+}
+
+.task-form input {
+  padding: 10px;
+  border: 1px solid #ccd;
+  border-radius: 6px;
+  font-size: 1rem;
+  min-width: 160px;
+  background: #fff;
+}
+
+/* Button styling */
+.task-form button {
+  background: #36b87e;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 24px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.18s;
+}
+
+.task-form button:hover {
+  background: #299e6c;
+}
+
+/* List styling */
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.task-list-item {
+  background: #fff;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  padding: 18px 20px;
+  box-shadow: 0 1px 5px rgba(0,0,0,0.05);
+  margin-bottom: 20px;
+  width: 320px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Actions for each task */
+.task-actions {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.task-actions button {
+  background: #273148;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 18px;
+  cursor: pointer;
+  font-size: 0.98rem;
+  transition: background 0.14s;
+}
+
+.task-actions button:hover {
+  background: #1f2633;
+}
+.dashboard-overview {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.task-filter-sort {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.task-filter-sort select {
+  padding: 6px 12px;
+  font-size: 1rem;
+}
+
+.task-list {
+  list-style: none;
+  padding: 0;
+}
+
+.task-list-item {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  padding: 12px;
+  background: #fff;
+}
+
+.task-list-item.todo {
+  border-left: 4px solid #4287f5;
+}
+.task-list-item["in-progress"] {
+  border-left: 4px solid #ffa500;
+}
+.task-list-item.done {
+  border-left: 4px solid #3ea64f;
+}
+
+.task-actions button {
+  padding: 6px 12px;
+  background-color: #4287f5;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+
+.cancel-btn {
+  margin-left: 10px;
+  background-color: #aaa;
+  color: white;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 6px;
+  cursor: pointer;
+}
